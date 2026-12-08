@@ -84,7 +84,7 @@ export const intro = {
     text: [" Hey,", "I'm "]
   },
   title: "James Tsetsekas",
-  description: "Web & Digital Experience Developer at RightFiber and Product Engineer at Conduit. I build customer-facing React experiences and open-source Nostr commerce with Bitcoin and Lightning.",
+  description: "Web & Digital Experience Developer at RightFiber. I build customer-facing React applications and work on open-source software and developer tools.",
   image: profile.src,
   buttons: [
     {
@@ -109,7 +109,7 @@ export const about = {
   title: "About Me",
   description: [
     "I'm a Web & Digital Experience Developer at RightFiber, where I build React applications for customer-facing digital experiences.",
-    "I also work as a Product Engineer at Conduit, an open-source decentralized commerce platform built on Nostr with Bitcoin and Lightning payments. My Conduit work spans React and TypeScript product features, protocol-aware workflows, encrypted messaging, privacy-focused checkout, and payment flows.",
+    "Previously, I worked as a Product Engineer at Conduit, an open-source commerce platform built on Nostr with Bitcoin and Lightning payments. I built React and TypeScript features for encrypted messaging, privacy-focused checkout, and payments.",
     "My independent work includes Bitcoin market analytics, Lightning wallet tools, digital-securities settlement prototypes, AI-assisted developer tools, and technical writing. I founded the Jersey City Bitcoin Meetup and Socratic Seminar, where I organize practical discussions around Bitcoin, Lightning, privacy, and protocol development. Outside of code, I ski and self-host more than I probably should.",
   ],
 };
@@ -128,7 +128,7 @@ export const work = {
     },
     {
       title: "Product Engineering",
-      description: "At Conduit, I build React and TypeScript marketplace and merchant workflows for open-source Nostr commerce with Bitcoin and Lightning.",
+      description: "I build product workflows for commerce and payments, drawing on experience with React, TypeScript, Nostr, and Lightning.",
       icons: [
         { icon: faNetworkWired },
         { icon: faBitcoin },
@@ -437,12 +437,12 @@ export const projects = {
   cards: [
     {
       title: "Conduit — Open-Source Nostr Commerce",
-      description: "As a Product Engineer at Conduit, I build React and TypeScript marketplace and merchant features for open-source commerce on Nostr, including encrypted messaging, privacy-focused checkout, and Bitcoin Lightning payment flows.",
+      description: "Built React and TypeScript marketplace and merchant features as a Product Engineer at Conduit, including encrypted messaging, privacy-focused checkout, and Bitcoin Lightning payment flows.",
       linkIcons: [
         { icon: faNetworkWired },
         { icon: faBitcoin },
         { icon: faChrome, link: "https://conduit.market/" },
-        { icon: faGithub, link: "https://github.com/Conduit-BTC" }
+        { icon: faGithub, link: "https://github.com/Conduit-BTC/conduit-mono" }
       ]
     },
     {
@@ -725,7 +725,7 @@ export const contact = {
 export const SEO = {
   // 50 - 60 char
   title: "James Tsetsekas | Web & Product Engineer",
-  description: "Web & Digital Experience Developer at RightFiber and Product Engineer at Conduit, building React experiences and Nostr commerce.",
+  description: "Web & Digital Experience Developer at RightFiber. Explore my work in React, open protocols, Bitcoin Lightning, and developer tooling.",
   image: profile.src,
 };
 
@@ -763,18 +763,6 @@ export const links = {
       link: "https://x.com/JamesTsetsekas",
       icon: faTwitter,
       iconb: faTwitterSquare,
-    },
-    {
-      title: "Conduit",
-      link: "https://conduit.market/",
-      icon: faBitcoin,
-      iconb: faNetworkWired,
-    },
-    {
-      title: "Conduit GitHub",
-      link: "https://github.com/Conduit-BTC",
-      icon: faGithub,
-      iconb: faGithubAlt,
     },
   ]
 };
