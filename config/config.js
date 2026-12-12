@@ -94,7 +94,7 @@ export const intro = {
     },
     {
       title: "Resume",
-      link: "https://drive.google.com/file/d/1eiKzle8AcAT-6E8ut5n2vl-d3FKoYAs8/view?usp=sharing",
+      link: "/pdf/resume.pdf",
       isPrimary: false,
     },
     {
